@@ -9,13 +9,13 @@ redirect_from:
 
 # Hi there! I'm Mathias.
 
-I am currently pursuing a PhD in Machine Learning at the [University of Oxford](https://www.ox.ac.uk/) as part of the [EPSRC CDT in Autonomous Intelligent Machines and Systems](https://aims.robots.ox.ac.uk/) and the [Department of Computer Science](https://www.cs.ox.ac.uk/). I am grateful to be supervised by Professor [Alessandro Abate](https://www.cs.ox.ac.uk/people/alessandro.abate/home.html).
+I'm a PhD student in Machine Learning at the [University of Oxford](https://www.ox.ac.uk/), affiliated with the [EPSRC CDT in Autonomous Intelligent Machines and Systems](https://aims.robots.ox.ac.uk/) and the [Department of Computer Science](https://www.cs.ox.ac.uk/). I'm grateful to be supervised by Professor [Alessandro Abate](https://www.cs.ox.ac.uk/people/alessandro.abate/home.html).
 
-My research focuses on _instruction following_ and _safety_ in reinforcement learning (RL). That is, I am interested in how RL agents can learn to follow high-level instructions (e.g. natural or formal language commands) while ensuring that they operate safely and effectively in complex environments. This is a crucial aspect of developing autonomous systems that can interact with humans and the world in a reliable manner.
+My research focuses on multi-task reinforcement learning: training generalist RL agents to zero-shot execute high-level instructions in complex environments. I study formally specified tasks, which enables training policies with verifiable rewards. Most of my work explores training algorithms, task representations, and inductive biases to improve learning and generalisation (ICLR'25 Oral, NeurIPS'26, IJCAI'26).
 
-Previously, I have worked on learning decision trees for explainable and effective controller representation. I also have an interest in logic and knowledge representation, and have worked on integrating formal logical knowledge with learning-based reasoning approaches (e.g. knowledge graph embeddings or graph neural networks). For more details, see my [publications](publications/).
+I also work on statistical safety guarantees for multi-task policies (ICML'26), as well as ongoing projects on flow-matching policies for offline RL, scalable benchmarking, and robotics applications. For more details, see my [publications](publications/).
 
-During my PhD, I interned at [Google DeepMind](https://deepmind.google) and [QuantCo](https://www.quantco.com/).
+During my PhD, I have interned at [Google DeepMind](https://deepmind.google), working on RL for model-driven context management in LLM agents, and at [QuantCo](https://www.quantco.com/), where I built computer-use agents for complex workflows.
 
 # Education
 
@@ -26,7 +26,7 @@ During my PhD, I interned at [Google DeepMind](https://deepmind.google) and [Qua
 # News
 
 - [10/2026] Excited to announce that our paper [Zero-Shot Instruction Following in RL via Structured LTL Representations](https://arxiv.org/pdf/2602.14344) has been accepted at NeurIPS 2026!
-- [09/2026] Announcing [Jaxolotl](https://github.com/mathiasj33/jaxolotl), our new JAX framework for multi-task LTL-RL! Check out the [preprint](https://arxiv.org/pdf/2609.38065).
+- [09/2026] Announcing [Jaxolotl](https://github.com/mathiasj33/jaxolotl), our new JAX framework for multi-task LTL-RL! Check out the [website](https://jaxolotl-rl.github.io/).
 - [04/2026] Happy to announce one accepted paper at ICML'26 and one paper at IJCAI'26! 
 - [02/2026] I am excited to join [Google DeepMind](https://deepmind.google/) as a student researcher! I will be working on RL for context management in LLMs.
 - [01/2026] Two new preprints are out! Check out the [publications page](publications/) for details.
