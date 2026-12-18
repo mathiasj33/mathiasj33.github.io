@@ -25,6 +25,7 @@ During my PhD, I have interned at [Google DeepMind](https://deepmind.google), wo
 
 # News
 
+- [12/2026] Two papers accepted at ICLR 2027! Check out the [publications page](publications/) for details.
 - [10/2026] Excited to announce that our paper [Zero-Shot Instruction Following in RL via Structured LTL Representations](https://arxiv.org/pdf/2602.14344) has been accepted at NeurIPS 2026!
 - [09/2026] Announcing [Jaxolotl](https://github.com/mathiasj33/jaxolotl), our new JAX framework for multi-task LTL-RL! Check out the [website](https://jaxolotl-rl.github.io/).
 - [04/2026] Happy to announce one accepted paper at ICML'26 and one paper at IJCAI'26! 
