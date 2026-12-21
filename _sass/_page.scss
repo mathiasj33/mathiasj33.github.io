@@ -55,6 +55,23 @@
     border-bottom: 1px solid $border-color;
   }
 
+  .about-intro p {
+    text-wrap: pretty;
+  }
+
+  .publications-heading {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.25em 1em;
+
+    small {
+      font-weight: normal;
+      font-style: italic;
+    }
+  }
+
   p, li, dl {
     font-size: 1em;
   }

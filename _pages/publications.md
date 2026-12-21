@@ -4,7 +4,8 @@ permalink: /publications/
 author_profile: true
 ---
 
-## Publications
+## Publications <small>* Equal contribution</small>
+{: #publications .publications-heading}
 
 <b>Jackermeier, M.\*</b>, Cloete, J.\*, Abate, A. (2027). <b>Jaxolotl: A Unified High-Performance Benchmark Suite for LTL-Based Multi-Task RL</b>. In <i>ICLR'27</i>. [(arXiv)](https://arxiv.org/pdf/2609.38065){:target="\_blank"} [(website)](https://jaxolotl-rl.github.io){:target="\_blank"}
 

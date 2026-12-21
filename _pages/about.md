@@ -9,13 +9,17 @@ redirect_from:
 
 # Hi there! I'm Mathias.
 
+<div class="about-intro" markdown="1">
+
 I'm a PhD student in Machine Learning at the [University of Oxford](https://www.ox.ac.uk/), affiliated with the [EPSRC CDT in Autonomous Intelligent Machines and Systems](https://aims.robots.ox.ac.uk/) and the [Department of Computer Science](https://www.cs.ox.ac.uk/). I'm grateful to be supervised by Professor [Alessandro Abate](https://www.cs.ox.ac.uk/people/alessandro.abate/home.html).
 
-My research focuses on multi-task reinforcement learning: training generalist RL agents to zero-shot execute high-level instructions in complex environments. I study formally specified tasks, which enables training policies with verifiable rewards. Most of my work explores training algorithms, task representations, and inductive biases to improve learning and generalisation (ICLR'25 Oral, NeurIPS'26, IJCAI'26).
+During my PhD, I worked at [Google DeepMind](https://deepmind.google/) on reinforcement learning for context management in long-horizon LLM agents, and at [QuantCo](https://www.quantco.com/) on computer-use agents for complex workflows.
 
-I also work on statistical safety guarantees for multi-task policies (ICML'26), as well as ongoing projects on flow-matching policies for offline RL, scalable benchmarking, and robotics applications. For more details, see my [publications](publications/).
+My research focuses on multi-task reinforcement learning. I study how to train generalist agents that can follow complex, previously unseen instructions in long-horizon environments. I use formally specified tasks to provide verifiable rewards, and develop training algorithms, task representations and inductive biases that improve learning and generalisation (ICLR ’25 Oral, NeurIPS ’26, IJCAI ’26, ICLR ’27).
 
-During my PhD, I have interned at [Google DeepMind](https://deepmind.google), working on RL for model-driven context management in LLM agents, and at [QuantCo](https://www.quantco.com/), where I built computer-use agents for complex workflows.
+I also work on probabilistic performance guarantees for multi-task policies (ICML ’26) and scalable benchmarking (ICLR ’27). My current projects explore flow-matching policies for offline RL and robotics. For more details, see my [publications](publications/).
+
+</div>
 
 # Education
 
